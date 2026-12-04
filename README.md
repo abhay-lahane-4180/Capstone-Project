@@ -63,6 +63,16 @@ large size and potential sharing restrictions.
 ![Yearly Revenue](visualizations/yearly_revenue.png)
 
 
+
+## Project Report
+
+The EDA report contains data cleaning methodology,
+data analysis, visualizations, business insights
+and recommendations.
+
+[Download EDA Report](reports/EDA_Final_Report.docx)
+
+
 ### Sample Dataset
 
 A sample of 1,000 cleaned transaction records
